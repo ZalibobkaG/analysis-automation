@@ -1,2 +1,4 @@
 sales.csv
 sales_clean.csv
+.DS_Store
+__pycache__/
